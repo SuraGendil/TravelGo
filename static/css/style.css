@@ -1,0 +1,79 @@
+/* static/css/style.css */
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.card {
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+.btn-primary {
+  background-color: #0d6efd;
+}
+
+/* Global responsive tweaks */
+.container, .container-fluid {
+  max-width: 1200px;
+}
+
+/* Navbar logo responsive */
+.nav_logo {
+  height: 40px;
+  width: auto;
+}
+@media (max-width: 576px) {
+  .nav_logo { height: 32px; }
+}
+
+/* Centered main image */
+.img_center {
+  max-width: 220px;
+  width: 50%;
+  height: auto;
+}
+@media (max-width: 576px) {
+  .img_center { max-width: 160px; width: 60%; }
+}
+
+/* Auth form centering & sizing */
+#auth-form { padding: 1rem 0; }
+#auth-form .card { width: 100%; }
+#auth-form .card-body { padding: 1.5rem; }
+@media (min-width: 768px) {
+  /* a little narrower on large screens */
+  #auth-form .col-md-6 { max-width: 420px; }
+}
+
+/* Make form inputs full-width and more touch-friendly on small screens */
+@media (max-width: 576px) {
+  #authForm .form-control, #authForm .btn { font-size: 0.95rem; padding: 0.6rem 0.75rem; }
+}
+
+/* Feature icons size */
+.fitur_1, .fitur_2, .fitur_3, .fitur_4 {
+  font-size: 2.2rem;
+}
+@media (max-width: 576px) {
+  .fitur_1, .fitur_2, .fitur_3, .fitur_4 { font-size: 1.6rem; }
+}
+
+/* Tables: allow horizontal scroll on small screens */
+.table-responsive {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* Modals: make full-height scrollable on small devices */
+.modal-dialog { max-width: 900px; margin: 1.75rem auto; }
+@media (max-width: 576px) {
+  .modal-dialog { max-width: 100%; margin: 0.5rem; }
+  .modal-content { max-height: calc(100vh - 100px); overflow-y: auto; border-radius: .25rem; }
+}
+
+/* Footer stacking on small screens */
+@media (max-width: 768px) {
+  footer .row { text-align: center; }
+  footer .col-md-4, footer .col-md-3, footer .col-md-2 { margin-bottom: 1rem; }
+}
+
+/* Small accessibility tweak for focus outlines */
+a:focus, button:focus, input:focus { outline: 3px solid rgba(0,123,255,0.15); outline-offset: 2px; }
